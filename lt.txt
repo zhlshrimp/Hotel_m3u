@@ -591,7 +591,6 @@ IPTV魅力时尚,http://61.138.99.166:10080/udp/239.3.3.132:10001
 卡酷少儿,http://116.128.243.121:85/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 吕梁一台,http://124.165.251.82:85/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 吕梁二台,http://124.165.251.82:85/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
-哈尔滨影视,http://221.212.193.93:9003/hls/9029/index.m3u8
 喜剧影院,http://61.138.99.166:10080/hls/115/index.m3u8
 喜剧影院,http://61.138.99.166:10080/udp/239.3.3.115:10001
 嘉佳卡通,http://11.1.1.11:9901/tsfile/live/1108_1.m3u8
