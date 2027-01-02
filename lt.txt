@@ -38,6 +38,7 @@ CCTV1,http://110.72.59.168:8181/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&au
 CCTV1,http://171.116.255.93:9003/hls/1/index.m3u8
 CCTV1,http://171.116.255.135:9003/hls/1/index.m3u8
 CCTV1,http://171.116.255.94:9003/hls/1/index.m3u8
+CCTV1,http://61.161.61.129:9004/hls/1/index.m3u8
 CCTV2,http://119.62.24.75:50085/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV2,http://60.8.75.178:9002/hls/2/index.m3u8
 CCTV2,http://124.165.251.82:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -77,6 +78,7 @@ CCTV2,http://110.72.59.168:8181/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&au
 CCTV2,http://171.116.255.93:9003/hls/2/index.m3u8
 CCTV2,http://171.116.255.135:9003/hls/2/index.m3u8
 CCTV2,http://171.116.255.94:9003/hls/2/index.m3u8
+CCTV2,http://61.161.61.129:9004/hls/2/index.m3u8
 CCTV3,http://60.8.75.178:9002/hls/3/index.m3u8
 CCTV3,http://124.165.251.82:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV3,http://116.128.243.121:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -117,6 +119,7 @@ CCTV3,http://110.72.59.168:8181/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&au
 CCTV3,http://171.116.255.93:9003/hls/3/index.m3u8
 CCTV3,http://171.116.255.135:9003/hls/3/index.m3u8
 CCTV3,http://171.116.255.94:9003/hls/3/index.m3u8
+CCTV3,http://61.161.61.129:9004/hls/3/index.m3u8
 CCTV4,http://119.62.24.75:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV4,http://60.8.75.178:9002/hls/4/index.m3u8
 CCTV4,http://124.165.251.82:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -155,6 +158,7 @@ CCTV4,http://110.72.59.168:8181/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&au
 CCTV4,http://171.116.255.93:9003/hls/4/index.m3u8
 CCTV4,http://171.116.255.135:9003/hls/4/index.m3u8
 CCTV4,http://171.116.255.94:9003/hls/4/index.m3u8
+CCTV4,http://61.161.61.129:9004/hls/4/index.m3u8
 CCTV5,http://119.62.24.75:50085/tsfile/live/0006_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV5,http://60.8.75.178:9002/hls/7/index.m3u8
 CCTV5+,http://60.8.75.178:9002/hls/17/index.m3u8
@@ -218,6 +222,8 @@ CCTV5,http://171.116.255.135:9003/hls/5/index.m3u8
 CCTV5+,http://171.116.255.135:9003/hls/6/index.m3u8
 CCTV5,http://171.116.255.94:9003/hls/5/index.m3u8
 CCTV5+,http://171.116.255.94:9003/hls/6/index.m3u8
+CCTV5,http://61.161.61.129:9004/hls/6/index.m3u8
+CCTV5+,http://61.161.61.129:9004/hls/7/index.m3u8
 CCTV6,http://119.62.24.75:50085/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV6,http://60.8.75.178:9002/hls/6/index.m3u8
 CCTV6,http://124.165.251.82:85/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -263,6 +269,7 @@ CCTV6,http://110.72.59.168:8181/tsfile/live/0006_2.m3u8?key=txiptv&playlive=1&au
 CCTV6,http://171.116.255.93:9003/hls/7/index.m3u8
 CCTV6,http://171.116.255.135:9003/hls/7/index.m3u8
 CCTV6,http://171.116.255.94:9003/hls/7/index.m3u8
+CCTV6,http://61.161.61.129:9004/hls/8/index.m3u8
 CCTV7,http://119.62.24.75:50085/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV7,http://60.8.75.178:9002/hls/9/index.m3u8
 CCTV7,http://124.165.251.82:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -299,6 +306,7 @@ CCTV7,http://110.72.59.168:8181/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&au
 CCTV7,http://171.116.255.93:9003/hls/8/index.m3u8
 CCTV7,http://171.116.255.135:9003/hls/8/index.m3u8
 CCTV7,http://171.116.255.94:9003/hls/8/index.m3u8
+CCTV7,http://61.161.61.129:9004/hls/9/index.m3u8
 CCTV8,http://60.8.75.178:9002/hls/8/index.m3u8
 CCTV8,http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV8,http://116.128.243.121:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -334,6 +342,7 @@ CCTV8,http://110.72.59.168:8181/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&au
 CCTV8,http://171.116.255.93:9003/hls/9/index.m3u8
 CCTV8,http://171.116.255.135:9003/hls/9/index.m3u8
 CCTV8,http://171.116.255.94:9003/hls/9/index.m3u8
+CCTV8,http://61.161.61.129:9004/hls/10/index.m3u8
 CCTV9,http://119.62.24.75:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV9,http://60.8.75.178:9002/hls/51/index.m3u8
 CCTV9,http://124.165.251.82:85/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -366,6 +375,7 @@ CCTV9,http://110.72.59.168:8181/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&au
 CCTV9,http://171.116.255.93:9003/hls/10/index.m3u8
 CCTV9,http://171.116.255.135:9003/hls/10/index.m3u8
 CCTV9,http://171.116.255.94:9003/hls/10/index.m3u8
+CCTV9,http://61.161.61.129:9004/hls/11/index.m3u8
 CCTV10,http://119.62.24.75:50085/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV10,http://60.8.75.178:9002/hls/10/index.m3u8
 CCTV10,http://124.165.251.82:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -401,6 +411,7 @@ CCTV10,http://110.72.59.168:8181/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&a
 CCTV10,http://171.116.255.93:9003/hls/11/index.m3u8
 CCTV10,http://171.116.255.135:9003/hls/11/index.m3u8
 CCTV10,http://171.116.255.94:9003/hls/11/index.m3u8
+CCTV10,http://61.161.61.129:9004/hls/12/index.m3u8
 CCTV11,http://60.8.75.178:9002/hls/11/index.m3u8
 CCTV11,http://124.165.251.82:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV11,http://116.128.243.121:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -434,6 +445,7 @@ CCTV11,http://110.72.59.168:8181/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&a
 CCTV11,http://171.116.255.93:9003/hls/12/index.m3u8
 CCTV11,http://171.116.255.135:9003/hls/12/index.m3u8
 CCTV11,http://171.116.255.94:9003/hls/12/index.m3u8
+CCTV11,http://61.161.61.129:9004/hls/13/index.m3u8
 CCTV12,http://60.8.75.178:9002/hls/12/index.m3u8
 CCTV12,http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV12,http://116.128.243.121:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -470,6 +482,7 @@ CCTV12,http://110.72.59.168:8181/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&a
 CCTV12,http://171.116.255.93:9003/hls/13/index.m3u8
 CCTV12,http://171.116.255.135:9003/hls/13/index.m3u8
 CCTV12,http://171.116.255.94:9003/hls/13/index.m3u8
+CCTV12,http://61.161.61.129:9004/hls/14/index.m3u8
 CCTV13,http://119.62.24.75:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV13,http://60.8.75.178:9002/hls/13/index.m3u8
 CCTV13,http://124.165.251.82:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -509,6 +522,7 @@ CCTV13,http://110.72.59.168:8181/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&a
 CCTV13,http://171.116.255.93:9003/hls/14/index.m3u8
 CCTV13,http://171.116.255.135:9003/hls/14/index.m3u8
 CCTV13,http://171.116.255.94:9003/hls/14/index.m3u8
+CCTV13,http://61.161.61.129:9004/hls/15/index.m3u8
 CCTV14,http://119.62.24.75:50085/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV14,http://60.8.75.178:9002/hls/14/index.m3u8
 CCTV14,http://124.165.251.82:85/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -643,6 +657,7 @@ CCTV810,http://110.72.59.168:8181/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&
 BTV北京卫视,http://114.241.110.29:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 三沙卫视,http://101.18.29.153:808/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
+上海东方卫视,http://61.161.61.129:9004/hls/51/index.m3u8
 上海卫视,http://116.128.243.121:85/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
 上海卫视,http://139.208.184.34:85/tsfile/live/0107_1.m3u8?key=txiptv&playlive=0&authid=0
 上海卫视,http://110.72.78.200:8181/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -679,6 +694,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 东南卫视,http://110.72.78.200:8181/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
 东南卫视,http://110.72.59.189:8181/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
 东南卫视,http://110.72.59.168:8181/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
+东南卫视,http://61.161.61.129:9004/hls/46/index.m3u8
 东南卫视新,http://39.134.231.18:80/wh7f454c46tw1910952601_-1339149925/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226423/1.m3u8
 东方卫视,http://119.62.24.75:50085/tsfile/live/0127_1.m3u8?key=txiptv&playlive=0&authid=0
 东方卫视,http://60.8.75.178:9002/hls/41/index.m3u8
@@ -745,6 +761,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 云南卫视,http://171.116.255.93:9003/hls/48/index.m3u8
 云南卫视,http://171.116.255.135:9003/hls/48/index.m3u8
 云南卫视,http://171.116.255.94:9003/hls/48/index.m3u8
+云南卫视,http://61.161.61.129:9004/hls/56/index.m3u8
 云南卫视新,http://39.134.231.97:80/wh7f454c46tw1712859520_-1441801815/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226427/1.m3u8
 兵团卫视,http://61.138.99.166:10080/hls/89/index.m3u8
 兵团卫视,http://61.138.99.166:10080/udp/239.3.3.89:10001
@@ -754,6 +771,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 兵团卫视,http://171.116.255.93:9003/hls/50/index.m3u8
 兵团卫视,http://171.116.255.135:9003/hls/50/index.m3u8
 兵团卫视,http://171.116.255.94:9003/hls/50/index.m3u8
+兵团卫视,http://61.161.61.129:9004/hls/42/index.m3u8
 内蒙卫视,http://171.116.255.93:9003/hls/38/index.m3u8
 内蒙卫视,http://171.116.255.135:9003/hls/38/index.m3u8
 内蒙卫视,http://171.116.255.94:9003/hls/38/index.m3u8
@@ -773,6 +791,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 内蒙古卫视,http://110.72.78.200:8181/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
 内蒙古卫视,http://110.72.59.189:8181/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
 内蒙古卫视,http://110.72.59.168:8181/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
+内蒙古卫视,http://61.161.61.129:9004/hls/39/index.m3u8
 内蒙古卫视新,http://39.134.231.30:80/wh7f454c46tw1959930336_355040764/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226421/1.m3u8
 农林卫视,http://110.72.78.200:8181/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&authid=0
 农林卫视,http://110.72.59.189:8181/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -812,6 +831,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 北京卫视,http://171.116.255.93:9003/hls/20/index.m3u8
 北京卫视,http://171.116.255.135:9003/hls/20/index.m3u8
 北京卫视,http://171.116.255.94:9003/hls/20/index.m3u8
+北京卫视,http://61.161.61.129:9004/hls/30/index.m3u8
 北京卫视4K,http://121.19.134.180:808/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
 北京卫视新,http://39.134.231.28:80/wh7f454c46tw793828966_835031894/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226452/1.m3u8
 北京卫视高4K,http://101.18.29.153:808/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -842,6 +862,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 吉林卫视,http://171.116.255.93:9003/hls/34/index.m3u8
 吉林卫视,http://171.116.255.135:9003/hls/34/index.m3u8
 吉林卫视,http://171.116.255.94:9003/hls/34/index.m3u8
+吉林卫视,http://61.161.61.129:9004/hls/31/index.m3u8
 吉林卫视新,http://111.7.149.69:80/wh7f454c46tw1797897770_-1877656705/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226425/1.m3u8
 四川卫视,http://60.8.75.178:9002/hls/36/index.m3u8
 四川卫视,http://124.165.251.82:85/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -877,6 +898,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 四川卫视,http://171.116.255.93:9003/hls/44/index.m3u8
 四川卫视,http://171.116.255.135:9003/hls/44/index.m3u8
 四川卫视,http://171.116.255.94:9003/hls/44/index.m3u8
+四川卫视,http://61.161.61.129:9004/hls/52/index.m3u8
 四川卫视新,http://39.134.231.99:80/wh7f454c46tw1565845941_1521222118/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226429/1.m3u8
 天津卫视,http://60.8.75.178:9002/hls/23/index.m3u8
 天津卫视,http://124.165.251.82:85/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -908,6 +930,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 天津卫视,http://171.116.255.93:9003/hls/45/index.m3u8
 天津卫视,http://171.116.255.135:9003/hls/45/index.m3u8
 天津卫视,http://171.116.255.94:9003/hls/45/index.m3u8
+天津卫视,http://61.161.61.129:9004/hls/55/index.m3u8
 天津卫视新,http://111.7.149.90:80/wh7f454c46tw1663884672_1585987529/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226422/1.m3u8
 宁夏卫视,http://61.138.99.166:10080/hls/93/index.m3u8
 宁夏卫视,http://61.138.99.166:10080/udp/239.3.3.93:10001
@@ -923,6 +946,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 宁夏卫视,http://171.116.255.93:9003/hls/39/index.m3u8
 宁夏卫视,http://171.116.255.135:9003/hls/39/index.m3u8
 宁夏卫视,http://171.116.255.94:9003/hls/39/index.m3u8
+宁夏卫视,http://61.161.61.129:9004/hls/50/index.m3u8
 宁夏卫视新,http://39.134.231.97:80/wh7f454c46tw1840911831_-608813300/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226418/1.m3u8
 安徽卫视,http://60.8.75.178:9002/hls/28/index.m3u8
 安徽卫视,http://116.128.243.121:85/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -959,6 +983,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 安徽卫视,http://171.116.255.93:9003/hls/21/index.m3u8
 安徽卫视,http://171.116.255.135:9003/hls/21/index.m3u8
 安徽卫视,http://171.116.255.94:9003/hls/21/index.m3u8
+安徽卫视,http://61.161.61.129:9004/hls/43/index.m3u8
 安徽卫视新,http://39.134.231.15:80/wh7f454c46tw2518530034_-1953355464/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226578/1.m3u8
 山东卫视,http://60.8.75.178:9002/hls/32/index.m3u8
 山东卫视,http://124.165.251.82:85/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -997,6 +1022,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 山东卫视,http://171.116.255.93:9003/hls/41/index.m3u8
 山东卫视,http://171.116.255.135:9003/hls/41/index.m3u8
 山东卫视,http://171.116.255.94:9003/hls/41/index.m3u8
+山东卫视,http://61.161.61.129:9004/hls/38/index.m3u8
 山东卫视新,http://39.134.231.100:80/wh7f454c46tw1014320738_-1808220217/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226456/1.m3u8
 山西卫视,http://60.8.75.178:9002/hls/47/index.m3u8
 山西卫视,http://124.165.251.82:85/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1025,6 +1051,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 山西卫视,http://171.116.255.93:9003/hls/19/index.m3u8
 山西卫视,http://171.116.255.135:9003/hls/19/index.m3u8
 山西卫视,http://171.116.255.94:9003/hls/19/index.m3u8
+山西卫视,http://61.161.61.129:9004/hls/53/index.m3u8
 山西卫视新,http://39.134.231.38:80/wh7f454c46tw2064947005_1041190919/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226419/1.m3u8
 广东卫视,http://119.62.24.75:50085/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0
 广东卫视,http://60.8.75.178:9002/hls/43/index.m3u8
@@ -1061,6 +1088,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 广东卫视,http://171.116.255.93:9003/hls/26/index.m3u8
 广东卫视,http://171.116.255.135:9003/hls/26/index.m3u8
 广东卫视,http://171.116.255.94:9003/hls/26/index.m3u8
+广东卫视,http://61.161.61.129:9004/hls/57/index.m3u8
 广东卫视新,http://39.134.231.94:80/wh7f454c46tw3697929055_1747270208/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226454/1.m3u8
 广西卫视,http://119.62.24.75:50085/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0
 广西卫视,http://60.8.75.178:9002/hls/44/index.m3u8
@@ -1091,6 +1119,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 广西卫视,http://171.116.255.93:9003/hls/27/index.m3u8
 广西卫视,http://171.116.255.135:9003/hls/27/index.m3u8
 广西卫视,http://171.116.255.94:9003/hls/27/index.m3u8
+广西卫视,http://61.161.61.129:9004/hls/54/index.m3u8
 广西卫视新,http://39.134.231.92:80/wh7f454c46tw2010965651_2111519266/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226416/1.m3u8
 新疆卫视,http://61.138.99.166:10080/udp/239.3.3.97:10001
 新疆卫视,http://11.1.1.11:9901/tsfile/live/0110_1.m3u8
@@ -1106,6 +1135,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 新疆卫视,http://171.116.255.93:9003/hls/47/index.m3u8
 新疆卫视,http://171.116.255.135:9003/hls/47/index.m3u8
 新疆卫视,http://171.116.255.94:9003/hls/47/index.m3u8
+新疆卫视,http://61.161.61.129:9004/hls/61/index.m3u8
 新疆卫视新,http://39.134.231.9:80/wh7f454c46tw1065132586_-1152880440/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226657/1.m3u8
 旅游卫视,http://116.128.243.121:85/tsfile/live/0114_1.m3u8?key=txiptv&playlive=1&authid=0
 旅游卫视,http://11.1.1.11:9901/tsfile/live/0114_1.m3u8
@@ -1154,6 +1184,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 江苏卫视,http://171.116.255.93:9003/hls/35/index.m3u8
 江苏卫视,http://171.116.255.135:9003/hls/35/index.m3u8
 江苏卫视,http://171.116.255.94:9003/hls/35/index.m3u8
+江苏卫视,http://61.161.61.129:9004/hls/44/index.m3u8
 江苏卫视新,http://39.134.231.97:80/wh7f454c46tw2303700727_-1298083989/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226722/1.m3u8
 江西卫视,http://119.62.24.75:50085/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0
 江西卫视,http://60.8.75.178:9002/hls/37/index.m3u8
@@ -1189,6 +1220,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 江西卫视,http://171.116.255.93:9003/hls/36/index.m3u8
 江西卫视,http://171.116.255.135:9003/hls/36/index.m3u8
 江西卫视,http://171.116.255.94:9003/hls/36/index.m3u8
+江西卫视,http://61.161.61.129:9004/hls/60/index.m3u8
 江西卫视新,http://39.134.231.56:80/wh7f454c46tw1158406792_-1360174949/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226594/1.m3u8
 河北卫视,http://119.62.24.75:50085/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0
 河北卫视,http://60.8.75.178:9002/hls/18/index.m3u8
@@ -1224,6 +1256,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 河北卫视,http://171.116.255.93:9003/hls/29/index.m3u8
 河北卫视,http://171.116.255.135:9003/hls/29/index.m3u8
 河北卫视,http://171.116.255.94:9003/hls/29/index.m3u8
+河北卫视,http://61.161.61.129:9004/hls/59/index.m3u8
 河北卫视新,http://39.134.231.98:80/wh7f454c46tw1368784160_677398201/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226462/1.m3u8
 河南卫视,http://119.62.24.75:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
 河南卫视,http://60.8.75.178:9002/hls/34/index.m3u8
@@ -1255,6 +1288,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 河南卫视,http://171.116.255.93:9003/hls/30/index.m3u8
 河南卫视,http://171.116.255.135:9003/hls/30/index.m3u8
 河南卫视,http://171.116.255.94:9003/hls/30/index.m3u8
+河南卫视,http://61.161.61.129:9004/hls/58/index.m3u8
 河南卫视4K,http://www.cdnstv.com:6398/udp/@224.1.2.29:32000
 河南卫视新,http://39.134.231.100:80/wh7f454c46tw1573833565_-1341814012/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226639/1.m3u8
 浙江卫视,http://119.62.24.75:50085/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0
@@ -1297,6 +1331,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 浙江卫视,http://171.116.255.93:9003/hls/49/index.m3u8
 浙江卫视,http://171.116.255.135:9003/hls/49/index.m3u8
 浙江卫视,http://171.116.255.94:9003/hls/49/index.m3u8
+浙江卫视,http://61.161.61.129:9004/hls/45/index.m3u8
 浙江卫视新,http://39.134.231.97:80/wh7f454c46tw2109000907_-348739055/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226682/1.m3u8
 海南卫视,http://61.138.99.166:10080/hls/99/index.m3u8
 海南卫视,http://61.138.99.166:10080/udp/239.3.3.99:10001
@@ -1334,6 +1369,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 深圳卫视,http://171.116.255.93:9003/hls/43/index.m3u8
 深圳卫视,http://171.116.255.135:9003/hls/43/index.m3u8
 深圳卫视,http://171.116.255.94:9003/hls/43/index.m3u8
+深圳卫视,http://61.161.61.129:9004/hls/37/index.m3u8
 深圳卫视新,http://39.134.231.39:80/wh7f454c46tw1522842478_-1877712771/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226426/1.m3u8
 湖北卫视,http://119.62.24.75:50085/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0
 湖北卫视,http://60.8.75.178:9002/hls/40/index.m3u8
@@ -1365,6 +1401,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 湖北卫视,http://171.116.255.93:9003/hls/32/index.m3u8
 湖北卫视,http://171.116.255.135:9003/hls/32/index.m3u8
 湖北卫视,http://171.116.255.94:9003/hls/32/index.m3u8
+湖北卫视,http://61.161.61.129:9004/hls/36/index.m3u8
 湖北卫视新,http://39.134.231.92:80/wh7f454c46tw1613837573_620338441/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226424/1.m3u8
 湖南卫视,http://119.62.24.75:50085/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0
 湖南卫视,http://60.8.75.178:9002/hls/30/index.m3u8
@@ -1403,6 +1440,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 湖南卫视,http://171.116.255.93:9003/hls/33/index.m3u8
 湖南卫视,http://171.116.255.135:9003/hls/33/index.m3u8
 湖南卫视,http://171.116.255.94:9003/hls/33/index.m3u8
+湖南卫视,http://61.161.61.129:9004/hls/35/index.m3u8
 湖南卫视新,http://39.134.231.90:80/wh7f454c46tw2711464316_1302371928/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226659/1.m3u8
 甘肃卫视,http://119.62.24.75:50085/tsfile/live/0107_1.m3u8?key=txiptv&playlive=0&authid=0
 甘肃卫视,http://61.138.99.166:10080/hls/95/index.m3u8
@@ -1414,6 +1452,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 甘肃卫视,http://171.116.255.93:9003/hls/25/index.m3u8
 甘肃卫视,http://171.116.255.135:9003/hls/25/index.m3u8
 甘肃卫视,http://171.116.255.94:9003/hls/25/index.m3u8
+甘肃卫视,http://61.161.61.129:9004/hls/40/index.m3u8
 甘肃卫视新,http://39.134.231.94:80/wh7f454c46tw2194969850_189182108/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226415/1.m3u8
 福建卫视,http://171.116.255.93:9003/hls/24/index.m3u8
 福建卫视,http://171.116.255.135:9003/hls/24/index.m3u8
@@ -1426,6 +1465,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 西藏卫视,http://171.116.255.93:9003/hls/46/index.m3u8
 西藏卫视,http://171.116.255.135:9003/hls/46/index.m3u8
 西藏卫视,http://171.116.255.94:9003/hls/46/index.m3u8
+西藏卫视,http://61.161.61.129:9004/hls/49/index.m3u8
 西藏卫视新,http://39.134.231.91:80/wh7f454c46tw2595104276_-89746643/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226408/1.m3u8
 贵州卫视,http://119.62.24.75:50085/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0
 贵州卫视,http://60.8.75.178:9002/hls/38/index.m3u8
@@ -1455,6 +1495,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 贵州卫视,http://110.72.78.200:8181/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
 贵州卫视,http://110.72.59.189:8181/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
 贵州卫视,http://110.72.59.168:8181/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
+贵州卫视,http://61.161.61.129:9004/hls/47/index.m3u8
 贵州卫视新,http://39.134.231.97:80/wh7f454c46tw3483920866_1905570550/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226460/1.m3u8
 辽宁卫视,http://119.62.24.75:50085/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0
 辽宁卫视,http://60.8.75.178:9002/hls/31/index.m3u8
@@ -1492,6 +1533,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 辽宁卫视,http://171.116.255.93:9003/hls/37/index.m3u8
 辽宁卫视,http://171.116.255.135:9003/hls/37/index.m3u8
 辽宁卫视,http://171.116.255.94:9003/hls/37/index.m3u8
+辽宁卫视,http://61.161.61.129:9004/hls/32/index.m3u8
 辽宁卫视新,http://111.7.149.80:80/wh7f454c46tw1180832798_-32304707/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226457/1.m3u8
 重庆卫视,http://119.62.24.75:50085/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0
 重庆卫视,http://60.8.75.178:9002/hls/42/index.m3u8
@@ -1528,6 +1570,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 重庆卫视,http://171.116.255.93:9003/hls/22/index.m3u8
 重庆卫视,http://171.116.255.135:9003/hls/22/index.m3u8
 重庆卫视,http://171.116.255.94:9003/hls/22/index.m3u8
+重庆卫视,http://61.161.61.129:9004/hls/41/index.m3u8
 重庆卫视新,http://39.134.231.19:80/wh7f454c46tw1749912882_1727138139/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226420/1.m3u8
 陕西卫视,http://60.8.75.178:9002/hls/46/index.m3u8
 陕西卫视,http://124.165.251.82:85/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1550,6 +1593,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 陕西卫视,http://171.116.255.93:9003/hls/42/index.m3u8
 陕西卫视,http://171.116.255.135:9003/hls/42/index.m3u8
 陕西卫视,http://171.116.255.94:9003/hls/42/index.m3u8
+陕西卫视,http://61.161.61.129:9004/hls/48/index.m3u8
 陕西卫视新,http://39.134.231.95:80/wh7f454c46tw1237721587_-921717763/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226458/1.m3u8
 青海卫视,http://60.8.75.178:9002/hls/49/index.m3u8
 青海卫视,http://124.165.251.82:85/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1607,6 +1651,7 @@ BTV北京卫视,http://114.241.104.138:85/tsfile/live/16/1016_1.m3u8?key=txiptv
 黑龙江卫视,http://171.116.255.93:9003/hls/31/index.m3u8
 黑龙江卫视,http://171.116.255.135:9003/hls/31/index.m3u8
 黑龙江卫视,http://171.116.255.94:9003/hls/31/index.m3u8
+黑龙江卫视,http://61.161.61.129:9004/hls/33/index.m3u8
 
 其他,#genre#
 *中国教育1高清,http://171.125.40.147:85/tsfile/live/1097_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1838,6 +1883,7 @@ XZTV2,http://110.72.59.168:8181/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&au
 动作电影,http://110.72.59.189:8181/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
 动作电影,http://110.72.59.168:8181/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
 动漫秀场,http://www.cdnstv.com:6398/udp/@224.1.2.149:32000
+动漫秀场,http://61.161.61.129:9004/hls/84/index.m3u8
 动漫秀场新,http://39.134.231.100:80/wh7f454c46tw2289785877_-196840836/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226608/1.m3u8
 包头新闻综合频道,http://61.138.99.166:10080/hls/26/index.m3u8
 包头新闻综合频道,http://61.138.99.166:10080/udp/239.3.3.26:10001
@@ -1859,9 +1905,14 @@ XZTV2,http://110.72.59.168:8181/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&au
 卡酷少儿,http://171.116.255.93:9003/hls/57/index.m3u8
 卡酷少儿,http://171.116.255.135:9003/hls/57/index.m3u8
 卡酷少儿,http://171.116.255.94:9003/hls/57/index.m3u8
+发现之旅,http://61.161.61.129:9004/hls/82/index.m3u8
+吉视乡村,http://61.161.61.129:9004/hls/73/index.m3u8
 吉视影视,http://139.208.184.34:85/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0
+吉视影视,http://61.161.61.129:9004/hls/72/index.m3u8
 吉视生活,http://139.208.184.34:85/tsfile/live/1002_1.m3u8?key=txiptv&playlive=0&authid=0
+吉视生活,http://61.161.61.129:9004/hls/70/index.m3u8
 吉视都市,http://139.208.184.34:85/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0
+吉视都市,http://61.161.61.129:9004/hls/71/index.m3u8
 吕梁一台,http://124.165.251.82:85/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 吕梁二台,http://124.165.251.82:85/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 哈尔滨影视,http://221.212.193.93:9003/hls/9029/index.m3u8
@@ -1878,6 +1929,7 @@ XZTV2,http://110.72.59.168:8181/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&au
 嘉佳卡通,http://110.72.78.200:8181/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0
 嘉佳卡通,http://110.72.59.189:8181/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0
 嘉佳卡通,http://110.72.59.168:8181/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0
+嘉佳卡通,http://61.161.61.129:9004/hls/81/index.m3u8
 嘉佳卡通新,http://39.134.231.88:80/wh7f454c46tw2393013526_-1041709728/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226412/1.m3u8
 国学频道,http://www.cdnstv.com:6398/udp/@224.1.2.49:32000
 国学频道新,http://39.134.231.23:80/wh7f454c46tw479416041_1245503644/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226493/1.m3u8
@@ -2109,6 +2161,7 @@ XZTV2,http://110.72.59.168:8181/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&au
 电视指南,http://171.125.40.147:85/tsfile/live/1070_1.m3u8?key=txiptv&playlive=1&authid=0
 相声小品,http://61.138.99.166:10080/hls/122/index.m3u8
 相声小品,http://61.138.99.166:10080/udp/239.3.3.122:10001
+睛彩竞技,http://61.161.61.129:9004/hls/83/index.m3u8
 石家庄娱乐,http://101.18.29.153:808/tsfile/live/1038_1.m3u8?key=txiptv&playlive=1&authid=0
 石家庄新闻,http://101.18.29.153:808/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
 石家庄生活,http://101.18.29.153:808/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -2143,6 +2196,8 @@ XZTV2,http://110.72.59.168:8181/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&au
 足球频道高清,http://101.75.215.35:8008/hls/45/index.m3u8
 车迷,http://www.cdnstv.com:6398/udp/@224.1.2.146:32000
 车迷新,http://39.134.231.91:80/wh7f454c46tw1908651366_-1118003860/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226666/1.m3u8
+辉南,http://61.161.61.129:9004/hls/78/index.m3u8
+通化1,http://61.161.61.129:9004/hls/75/index.m3u8
 郏县,http://www.cdnstv.com:6398/udp/@224.1.2.103:32000
 郏县一套新,http://39.134.231.39:80/wh7f454c46tw2123791150_-868504704/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226712/1.m3u8
 郏县综合,http://11.1.1.11:9901/tsfile/live/1099_1.m3u8
@@ -2173,6 +2228,7 @@ XZTV2,http://110.72.59.168:8181/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&au
 金鹰卡通,http://171.116.255.93:9003/hls/56/index.m3u8
 金鹰卡通,http://171.116.255.135:9003/hls/56/index.m3u8
 金鹰卡通,http://171.116.255.94:9003/hls/56/index.m3u8
+金鹰卡通,http://61.161.61.129:9004/hls/85/index.m3u8
 金鹰卡通新,http://39.134.231.40:80/wh7f454c46tw2351037013_-1169824948/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226413/1.m3u8
 金鹰纪实,http://116.128.243.121:85/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 金鹰纪实,http://www.cdnstv.com:6398/udp/@224.1.2.147:32000
@@ -2184,6 +2240,7 @@ XZTV2,http://110.72.59.168:8181/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&au
 金鹰纪实高清,http://121.19.134.180:808/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
 长影频道,http://139.208.184.34:85/tsfile/live/1006_1.m3u8?key=txiptv&playlive=0&authid=0
 长影频道,http://58.245.91.17:9003/hls/31/index.m3u8
+长影频道,http://61.161.61.129:9004/hls/74/index.m3u8
 阳高,http://171.125.40.147:85/tsfile/live/1077_1.m3u8?key=txiptv&playlive=1&authid=0
 陶瓷,http://www.cdnstv.com:6398/udp/@224.1.2.144:32000
 陶瓷新,http://39.134.231.101:80/wh7f454c46tw1620604928_-1547102185/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226559/1.m3u8
